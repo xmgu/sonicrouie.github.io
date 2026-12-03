@@ -3,11 +3,15 @@ Lagrangian coordinate: position $x$, velocity $v(x,t)$
 Eulerian coordinate: position $\eta(x,t)$, velocity $u(\eta(x,t),t)=v(x,t)$
 
 Equation:
-$$\begin{cases}\partial_t\eta(x,t)=v(x,t)\\\eta(x,0)=\eta_0(x)\end{cases}$$
+\[
+\begin{cases}\partial_t\eta(x,t)=v(x,t)\\\eta(x,0)=\eta_0(x)\end{cases}
+\]
 The Eulerian domain：$\Omega(t)$, the Lagrangian domain: $\Omega(0)$. $\eta$ is the change of coordinates: $x \rightarrow \eta(x,t)$
 
 In Eulerian domain, the flat metric is $\delta_{ij}$, then induce a metric $g_{ab}$ in Lagrangian domain:
-$$g_{ab}=\delta_{ij}\frac{\partial \eta_i}{\partial x_a}\frac{\partial \eta_j}{\partial x_b},\,\,g=F^TF,\,\,g^{-1}=F^{-1}F^{-T}$$
+\[
+g_{ab}=\delta_{ij}\frac{\partial \eta_i}{\partial x_a}\frac{\partial \eta_j}{\partial x_b},\,\,g=F^TF,\,\,g^{-1}=F^{-1}F^{-T}
+\]
 [[Covariant Differentiation]] in Lagrangian domain: 
 Christoffel symbols $\Gamma^c_{ab}$:
 $$\begin{aligned}
